@@ -11,7 +11,7 @@ Create virtual environment
 
 3. virtualenv fakenews
 
-Activate the env(below is Mac, below would be similar for windows in the case in windows)
+Activate the env(below is Mac, pls find similar for windows in the case in windows)
 
 4 source fakenews/bin/activate
 
